@@ -47,3 +47,15 @@ body, html, #root {
   flex-direction: column;
   min-height: 100vh;
 }
+/* Hide nav links by default on mobile */
+.nav-links {
+  display: none;
+  flex-direction: column;
+  width: 100%;
+  background: #333;
+}
+
+/* Show nav links when active */
+.nav-links.active {
+  display: flex;
+}

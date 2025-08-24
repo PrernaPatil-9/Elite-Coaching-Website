@@ -1,0 +1,81 @@
+/* === Footer Section === */
+.footer {
+  background-color: #111827;
+  color: #d1d5db;
+  padding: 60px 0;
+}
+.footer-content {
+  display: flex;
+  flex-direction: column;
+}
+.footer-main {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #374151;
+}
+.footer-brand, .footer-links-container {
+  flex: 1;
+}
+.footer-logo {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+.footer-logo .logo-primary {
+  color: #4f46e5;
+}
+.footer-logo .logo-secondary {
+  color: #f59e0b;
+}
+.footer-links-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+.footer-links h3 {
+  color: white;
+  margin-bottom: 15px;
+}
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+.footer-links ul li a {
+  color: #d1d5db;
+  text-decoration: none;
+  line-height: 2;
+  transition: color 0.3s;
+}
+.footer-links ul li a:hover {
+  color: #4f46e5;
+}
+.footer-bottom {
+  padding-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.social-links a {
+  color: #d1d5db;
+  margin-left: 15px;
+  font-size: 1.2rem;
+  transition: color 0.3s;
+}
+.social-links a:hover {
+  color: #4f46e5;
+}
+
+/* === Responsive Styles === */
+@media (max-width: 768px) {
+  .footer-main, .footer-bottom, .footer-links-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .social-links {
+    margin-top: 20px;
+  }
+   .social-links a {
+    margin: 0 10px;
+  }
+}
